@@ -71,7 +71,7 @@ public class AdvancedAlchemy {
         }
 
         if(event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
-            event.accept(ModBlocks.BLUE_LOG);
+            event.accept(ModBlocks.GLAUCOUS_LOG);
         }
 
     }

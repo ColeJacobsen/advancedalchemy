@@ -57,7 +57,8 @@ public class ModExtraLootProvider implements LootTableSubProvider {
 
         biConsumer.accept(ANCIENT_CELL,
                 LootTable.lootTable().withPool(LootPool.lootPool()
-                        .setRolls(ConstantValue.exactly(1f)) //table is always rolled//Occurs 100% of the time
+                        .setRolls(ConstantValue.exactly(1f))
+                        .when(LootItemRandomChanceCondition.randomChance(0.33f))//table is always rolled//Occurs 100% of the time
                         .add(LootItem.lootTableItem(ModItems.ANCIENTCELL.get()))));
 
        // biConsumer.accept(HEAD,

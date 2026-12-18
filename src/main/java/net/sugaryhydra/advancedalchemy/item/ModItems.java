@@ -17,7 +17,7 @@ public class ModItems {
     public static final DeferredItem<Item> WITHERBONE = ITEMS.registerSimpleItem("wither_bone");
     //An ingredient found in *NEW BIOME*, used to create the Potion of The Extremophile variants
     public static final DeferredItem<Item> ANCIENTCELL = ITEMS.registerSimpleItem("ancient_cell");
-
+    //Elder Guardian Drop used to make the Potion of Haste variants and tridents
     public static final DeferredItem<Item> ELDERSPIKE = ITEMS.registerSimpleItem("elder_spike");
 
     //A custom Bow Item used to fire Splash/Lingering Potions

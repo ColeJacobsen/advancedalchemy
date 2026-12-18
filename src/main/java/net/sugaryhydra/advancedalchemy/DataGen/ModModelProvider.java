@@ -24,6 +24,6 @@ public class ModModelProvider extends ModelProvider {
         itemModels.createFlatItemModel(ModItems.SLINGSHOT.get(), ModelTemplates.BOW);
         itemModels.generateBow(ModItems.SLINGSHOT.get());
 
-        blockModels.createTrivialCube(ModBlocks.BLUE_LOG.get());
+        blockModels.createTrivialCube(ModBlocks.GLAUCOUS_LOG.get());
     }
 }
